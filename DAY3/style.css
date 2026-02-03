@@ -1,0 +1,31 @@
+img {
+    width: 200px;
+    
+    
+}
+body {
+    
+    
+}
+table,td,th {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 16px;
+    background-color: white;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    
+}
+.suu {
+    border: 5px solid black;
+    width: 300px;
+    padding: 1em;
+    margin: 1em;
+
+}
+.suu img {
+    width: 100%;
+}
+.suu dd {
+    text-align: justify;
+}

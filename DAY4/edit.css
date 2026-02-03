@@ -1,0 +1,29 @@
+.h{
+    margin-top: 250px;
+    text-align: center;
+   color: white;
+   font-size: 30px;
+    
+}
+body{
+   
+    background-image: url("https://images6.alphacoders.com/352/thumb-1920-352450.jpg");
+    background-size: cover;
+}
+.l{
+    color: white;
+}
+.r{
+    color: white;
+    margin-top: 200px;
+}
+.d{
+    text-align: center;
+    margin-top: 5px;
+  color: white;
+}
+.f{
+    text-align: center;
+    margin-top: 10px;
+  color: white;
+}

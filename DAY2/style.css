@@ -1,0 +1,12 @@
+h2 {
+            color :orange;
+        }
+        .edit{
+            color:blueviolet; 
+            border-style: dashed;
+            border-color: coral;
+            width: 75%;
+            text-align: justify;
+            padding: 20px;
+            margin: 100px;
+        }

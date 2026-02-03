@@ -1,0 +1,12 @@
+.para{
+    border: 3px solid black;
+    padding: 2em;
+
+     margin: 0 auto;
+
+     width : 50%;
+     text-align: justify;
+     background-color: pink;
+     background-image: url("https://pbs.twimg.com/media/Gz0mgsXacAAWaiF.jpg");
+     background-size: ;
+}

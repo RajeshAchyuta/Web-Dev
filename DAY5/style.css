@@ -1,0 +1,33 @@
+.f{
+    padding: auto;
+    margin-left: 20px;
+   
+
+}
+
+    
+
+.f:hover {
+    cursor: pointer;;
+}
+div{
+    ma
+    text-align: center;
+     /* background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRViXnXBGr7hdkRyRrG38IVwCxuAnpAlOj8cw&s); */ */
+
+    
+    
+    color:black;
+    background-color: white; 
+    background-size: 50px;
+    
+    
+}
+.h{
+    text-align: center;
+    font-style: italic;
+    font-size: x-large;
+}
+body{
+    background-color: blue;
+}
